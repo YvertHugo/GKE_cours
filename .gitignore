@@ -13,3 +13,5 @@ students.csv
 *.tfstate.*
 tfplan
 terraform.tfvars
+/terraform
+/terraform
